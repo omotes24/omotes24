@@ -10,6 +10,9 @@ I work on **out-of-distribution (OOD) detection**: telling when an input comes f
 ### Projects
 - An on-device wildlife detector on NVIDIA Jetson, installed on municipal land in Tsuruoka, Yamagata (team project).
 
-### Contributions
-- [matsuolab/geniac_prize_2026_baseline](https://github.com/matsuolab/geniac_prize_2026_baseline): the public baseline of the GENIAC Prize 2026 robotics competition
-- [Reusezer/DataView](https://github.com/Reusezer/DataView), [Reusezer/todo](https://github.com/Reusezer/todo)
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omotes24/omotes24/output/profile-night-green.svg">
+  <img src="https://raw.githubusercontent.com/omotes24/omotes24/output/profile-green.svg" alt="Contribution graph" width="100%">
+</picture>
