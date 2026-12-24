@@ -9,11 +9,8 @@ I'm a third-year undergraduate working on **out-of-distribution (OOD) detection*
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/omotes24/BURST"><picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omotes24/BURST/main/assets/burst-logo-dark.svg">
-        <img src="https://raw.githubusercontent.com/omotes24/BURST/main/assets/burst-logo.svg" alt="BURST" height="34">
-      </picture></a>
-      <p>OOD detection with a frozen diffusion model. A training image and its transpose set the unit of length for nearest-neighbour distances in the denoiser's features.</p>
+      <a href="https://github.com/omotes24/TRD"><img src="assets/trd-logo.svg" alt="TRD" height="34"></a>
+      <p>Transposition-relative distance, for OOD detection with a frozen diffusion model. How far an input is from a training image is measured against how far that image is from its own transposed copy.</p>
       <p><b>96.5%</b> mean AUROC&ensp;·&ensp;<b>1</b> forward pass, stopped part-way&ensp;·&ensp;<b>0</b> trained parameters</p>
     </td>
     <td width="50%" valign="top">
